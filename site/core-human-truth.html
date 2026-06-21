@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Core Human Truth — Free AI Skill to Distill Your Brand Truth in One Sentence</title>
+<meta name="description" content="A free, open agent skill that distills a brand, product, or audience into one validated, evidence-backed sentence (max 25 words) through a six-phase research pipeline. Install in Claude Code, Codex, or Cursor.">
+<link rel="canonical" href="https://brandedmayhem.com/skills/core-human-truth/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Core Human Truth — Distill Your Brand Truth in One Sentence">
+<meta property="og:description" content="A free, open AI agent skill. Six-phase research pipeline that produces one validated, evidence-backed brand truth sentence.">
+<meta property="og:url" content="https://brandedmayhem.com/skills/core-human-truth/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Core Human Truth",
+  "url": "https://brandedmayhem.com/skills/core-human-truth/",
+  "codeRepository": "https://github.com/Branded-Mayhem-Collective-LLC/branded-mayhem-skills",
+  "license": "https://opensource.org/licenses/MIT",
+  "programmingLanguage": "Agent Skill (Markdown)",
+  "applicationCategory": "AI agent skill",
+  "description": "Distills a brand, product, or audience down to one validated, evidence-backed sentence (max 25 words) through a six-phase research pipeline.",
+  "author": {"@type": "Organization", "name": "Branded Mayhem Collective LLC", "url": "https://brandedmayhem.com"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What does the Core Human Truth skill do?", "acceptedAnswer": {"@type": "Answer", "text": "It distills a brand, product, or audience down to one validated sentence of at most 25 words that captures the core human truth — the push-and-pull your audience feels but can't articulate. It runs a six-phase research pipeline and backs the sentence with triangulated, cited evidence."}},
+    {"@type": "Question", "name": "When should I not use it?", "acceptedAnswer": {"@type": "Answer", "text": "Skip it for quick taglines or copywriting (write the copy directly), when a validated truth already exists, or for non-brand research like market sizing or technology comparisons."}},
+    {"@type": "Question", "name": "What does it pair with?", "acceptedAnswer": {"@type": "Answer", "text": "It pairs with superpowers:brainstorming. Run brainstorming first to frame which truth you're hunting, then use Core Human Truth to run the evidence pipeline and distill the answer to one defensible line."}},
+    {"@type": "Question", "name": "How do I install it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill core-human-truth --agent claude-code -g -y. It also works with Codex and Cursor via the --agent flag."}}
+  ]
+}
+</script>
+<style>
+  :root{--bone:#f4f1ea;--paper:#fbf9f4;--ink:#1a1714;--muted:#6b635a;--red:#ff2e12;--line:#e2dcd0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bone);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:0 24px}
+  .back{display:inline-block;margin:32px 0 0;font-size:14px;color:var(--muted);text-decoration:none}
+  .back:hover{color:var(--red)}
+  .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:700;margin:40px 0 12px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,5.5vw,2.8rem);line-height:1.07;margin:0 0 16px;letter-spacing:-.01em}
+  .lede{font-size:1.16rem;color:var(--muted);margin:0 0 28px;max-width:60ch}
+  h2{font-family:Georgia,serif;font-size:1.4rem;margin:38px 0 12px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px;padding-left:22px}
+  li{margin:6px 0}
+  .pair{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:0 10px 10px 0;padding:16px 20px;margin:22px 0;color:var(--muted)}
+  .pair strong{color:var(--ink)}
+  .install{background:var(--ink);color:#f4f1ea;border-radius:12px;padding:18px 20px;margin:24px 0;overflow-x:auto}
+  .install code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;white-space:pre;color:#f4f1ea}
+  .install .lbl{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ff7a5e;margin-bottom:8px}
+  a{color:var(--red)}
+  ol.phases{padding-left:22px}
+  ol.phases li{margin:8px 0}
+  ol.phases b{color:var(--ink)}
+  .cta{border-top:1px solid var(--line);margin-top:40px;padding-top:26px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);margin-top:36px;padding:26px 0 60px;color:var(--muted);font-size:14px}
+  footer a{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Branded Mayhem Skills</a>
+  <p class="kicker">Free skill · MIT</p>
+  <h1>Core Human Truth</h1>
+  <p class="lede">Distill a brand, product, or audience down to one validated, evidence-backed sentence — the one thing your audience feels but can't say.</p>
+
+  <div class="install">
+    <span class="lbl">Install — Claude Code</span>
+    <code>npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill core-human-truth --agent claude-code -g -y</code>
+  </div>
+  <p style="font-size:14px;color:var(--muted)">Also works with Codex and Cursor — swap <code>--agent codex</code> or <code>--agent cursor</code>.</p>
+
+  <h2>What it does</h2>
+  <p>Most "brand truth" exercises end in a confident sentence nobody checked. This skill produces one sentence of <strong>at most 25 words</strong> that passes three hard gates — tension, emotion, agency — and is backed by triangulated, cited evidence. It's a research directive, not a brainstorming prompt.</p>
+
+  <div class="pair">
+    <strong>Pairs with <code>superpowers:brainstorming</code>.</strong> Brainstorming opens the divergent space and sharpens <em>which</em> truth you're hunting. This skill runs the evidence pipeline that distills it to one defensible line. Run brainstorming first when the question itself is still fuzzy.
+  </div>
+
+  <h2>How it works — six phases</h2>
+  <ol class="phases">
+    <li><b>Orientation</b> — define the lens, audience, and success criteria before any research.</li>
+    <li><b>Secondary sourcing</b> — sweep academic, industry, and media sources; map first tensions.</li>
+    <li><b>Qualitative synthesis</b> — cluster real public voices into a tension ladder, surface complaint to root cause.</li>
+    <li><b>Validation via triangulation</b> — draft 3–5 candidate sentences, score against evidence.</li>
+    <li><b>Extraction &amp; red team</b> — pick the strongest, attack it, raise truth density.</li>
+    <li><b>Packaging</b> — deliver the sentence with rationale, tension map, archetypes, and lexicon.</li>
+  </ol>
+
+  <h2>When not to use it</h2>
+  <ul>
+    <li><strong>Quick taglines or copywriting</strong> — if you want a headline without evidence, write the copy directly.</li>
+    <li><strong>A validated truth already exists</strong> — feed it straight into your positioning or copy.</li>
+    <li><strong>Non-brand research</strong> — market sizing and technology comparisons belong in a general research workflow.</li>
+  </ul>
+
+  <div class="cta">
+    <p><strong>Where this leads.</strong> A validated truth sentence is the foundation, not the finish line. Turning it into a complete, deployable brand system — positioning, messaging, naming, visual direction — is a full <strong>Brandprint</strong> engagement at <a href="https://brandedmayhem.com">brandedmayhem.com</a>.</p>
+  </div>
+
+  <footer>
+    <p>Source on <a href="https://github.com/Branded-Mayhem-Collective-LLC/branded-mayhem-skills">GitHub</a> · <a href="index.html">All skills</a> · MIT © 2026 Branded Mayhem Collective LLC</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Creative Thinking with AI — 10 Creativity Frameworks as Free Agent Workflows</title>
+<meta name="description" content="A free, open agent skill that runs 10 classic creativity frameworks — SCAMPER, Six Thinking Hats, Lotus Blossom, SWOT, Design Thinking and more — as structured AI workflows for ideation and stress-testing. Install in Claude Code, Codex, or Cursor.">
+<link rel="canonical" href="https://brandedmayhem.com/skills/creative-thinking-ai/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Creative Thinking with AI — 10 Frameworks as Agent Workflows">
+<meta property="og:description" content="A free, open AI agent skill. 10 classic creativity frameworks as structured workflows for ideation and stress-testing concepts.">
+<meta property="og:url" content="https://brandedmayhem.com/skills/creative-thinking-ai/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Creative Thinking with AI",
+  "url": "https://brandedmayhem.com/skills/creative-thinking-ai/",
+  "codeRepository": "https://github.com/Branded-Mayhem-Collective-LLC/branded-mayhem-skills",
+  "license": "https://opensource.org/licenses/MIT",
+  "programmingLanguage": "Agent Skill (Markdown)",
+  "applicationCategory": "AI agent skill",
+  "description": "Runs 10 classic creativity frameworks (SCAMPER, Six Thinking Hats, Lotus Blossom, and more) as structured AI workflows for ideation and stress-testing concepts.",
+  "author": {"@type": "Organization", "name": "Branded Mayhem Collective LLC", "url": "https://brandedmayhem.com"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What does the Creative Thinking with AI skill do?", "acceptedAnswer": {"@type": "Answer", "text": "It turns 10 classic creativity frameworks — SCAMPER, Six Thinking Hats, Mind Mapping, SWOT, Design Thinking, Lotus Blossom, Reverse Brainstorming, Random Word Stimulation, and Role Storming — into structured AI prompt workflows. Each generates 3 to 10 options per pass, then you critique with a different method and consolidate to a shortlist."}},
+    {"@type": "Question", "name": "When should I not use it?", "acceptedAnswer": {"@type": "Answer", "text": "Skip it for production drafting (move to a writing workflow once a concept is picked), for audience reaction testing, for narrative writing, or when the decision is already made and you'd only be justifying a foregone conclusion."}},
+    {"@type": "Question", "name": "What does it pair with?", "acceptedAnswer": {"@type": "Answer", "text": "It pairs with superpowers:brainstorming. Brainstorming opens the space and frames the real question; this skill is the structured engine that generates and stress-tests options with named methods once you know what you're solving."}},
+    {"@type": "Question", "name": "How do I install it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill creative-thinking-ai --agent claude-code -g -y. It also works with Codex and Cursor via the --agent flag."}}
+  ]
+}
+</script>
+<style>
+  :root{--bone:#f4f1ea;--paper:#fbf9f4;--ink:#1a1714;--muted:#6b635a;--red:#ff2e12;--line:#e2dcd0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bone);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:0 24px}
+  .back{display:inline-block;margin:32px 0 0;font-size:14px;color:var(--muted);text-decoration:none}
+  .back:hover{color:var(--red)}
+  .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:700;margin:40px 0 12px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,5.5vw,2.8rem);line-height:1.07;margin:0 0 16px;letter-spacing:-.01em}
+  .lede{font-size:1.16rem;color:var(--muted);margin:0 0 28px;max-width:60ch}
+  h2{font-family:Georgia,serif;font-size:1.4rem;margin:38px 0 12px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px;padding-left:22px}
+  li{margin:6px 0}
+  .pair{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:0 10px 10px 0;padding:16px 20px;margin:22px 0;color:var(--muted)}
+  .pair strong{color:var(--ink)}
+  .install{background:var(--ink);color:#f4f1ea;border-radius:12px;padding:18px 20px;margin:24px 0;overflow-x:auto}
+  .install code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;white-space:pre;color:#f4f1ea}
+  .install .lbl{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#ff7a5e;margin-bottom:8px}
+  a{color:var(--red)}
+  .methods{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:14px 0;padding:0;list-style:none}
+  .methods li{margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .methods b{color:var(--ink)}
+  .cta{border-top:1px solid var(--line);margin-top:40px;padding-top:26px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);margin-top:36px;padding:26px 0 60px;color:var(--muted);font-size:14px}
+  footer a{color:var(--ink)}
+  @media(max-width:520px){.methods{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Branded Mayhem Skills</a>
+  <p class="kicker">Free skill · MIT</p>
+  <h1>Creative Thinking with AI</h1>
+  <p class="lede">Ten classic creativity frameworks turned into structured AI workflows. Generate options at volume, then stress-test them with a different lens.</p>
+
+  <div class="install">
+    <span class="lbl">Install — Claude Code</span>
+    <code>npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill creative-thinking-ai --agent claude-code -g -y</code>
+  </div>
+  <p style="font-size:14px;color:var(--muted)">Also works with Codex and Cursor — swap <code>--agent codex</code> or <code>--agent cursor</code>.</p>
+
+  <h2>What it does</h2>
+  <p>A blank "give me ideas" prompt gives you mush. This skill gives the agent a <strong>named method</strong> and a structured prompt pattern for it, generates 3–10 options per pass, then critiques with a <em>different</em> method to stress-test. Diverge wide, converge with criteria, ship a shortlist.</p>
+
+  <div class="pair">
+    <strong>Pairs with <code>superpowers:brainstorming</code>.</strong> Brainstorming is the open, exploratory front — it surfaces intent and frames the real question. This skill is the structured engine once you know what you're solving. Run brainstorming first, then bring the framed problem here.
+  </div>
+
+  <h2>The 10 methods</h2>
+  <ul class="methods">
+    <li><b>SCAMPER</b> — variations on a thing</li>
+    <li><b>Six Thinking Hats</b> — structured angles</li>
+    <li><b>Mind Mapping</b> — fast landscape</li>
+    <li><b>Brainstorming</b> — raw volume</li>
+    <li><b>SWOT + TOWS</b> — strategic alignment</li>
+    <li><b>Design Thinking</b> — fuzzy human problems</li>
+    <li><b>Lotus Blossom</b> — depth on one seed</li>
+    <li><b>Reverse Brainstorming</b> — find failure modes</li>
+    <li><b>Random Word</b> — break stale rooms</li>
+    <li><b>Role Storming</b> — fast perspective shifts</li>
+  </ul>
+  <p>Plus combo patterns (SCAMPER × Hats, Lotus × SWOT), a scoring rubric, and a 60-minute workshop sprint outline.</p>
+
+  <h2>When not to use it</h2>
+  <ul>
+    <li><strong>Production drafting</strong> — once a concept is picked, move to a writing workflow.</li>
+    <li><strong>Audience reaction testing</strong> — that's a separate research step.</li>
+    <li><strong>The decision is already made</strong> — don't run methods to justify a foregone conclusion.</li>
+  </ul>
+
+  <div class="cta">
+    <p><strong>From Branded Mayhem.</strong> We use these in real client sprints. The full brand-strategy engagement lives at <a href="https://brandedmayhem.com">brandedmayhem.com</a>.</p>
+  </div>
+
+  <footer>
+    <p>Source on <a href="https://github.com/Branded-Mayhem-Collective-LLC/branded-mayhem-skills">GitHub</a> · <a href="index.html">All skills</a> · MIT © 2026 Branded Mayhem Collective LLC</p>
+  </footer>
+</div>
+</body>
+</html>

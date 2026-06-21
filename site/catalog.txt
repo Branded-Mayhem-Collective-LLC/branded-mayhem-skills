@@ -1,0 +1,30 @@
+BRANDED MAYHEM SKILLS
+Free, open, MIT-licensed agent skills from Branded Mayhem (brandedmayhem.com).
+Installable into Claude Code, Codex, or Cursor via `npx skills add`.
+Repository: https://github.com/Branded-Mayhem-Collective-LLC/branded-mayhem-skills
+Pairs with: superpowers:brainstorming (https://github.com/obra/superpowers)
+
+Install all (Claude Code):
+  npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --agent claude-code -g -y
+
+---
+
+CORE HUMAN TRUTH
+URL: https://brandedmayhem.com/skills/core-human-truth/
+Distills a brand, product, or audience down to one validated, evidence-backed
+sentence (max 25 words) through a six-phase research pipeline. Use for brand
+truth, audience insight, consumer truth, tension ladder, or "the one thing my
+audience feels but can't say." Pairs with superpowers:brainstorming — frame the
+question first, then distill the answer.
+Install:
+  npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill core-human-truth --agent claude-code -g -y
+
+CREATIVE THINKING WITH AI
+URL: https://brandedmayhem.com/skills/creative-thinking-ai/
+Runs 10 classic creativity frameworks (SCAMPER, Six Thinking Hats, Mind Mapping,
+SWOT, Design Thinking, Lotus Blossom, Reverse Brainstorming, Random Word
+Stimulation, Role Storming) as structured AI workflows for ideation and
+stress-testing. Pairs with superpowers:brainstorming — brainstorming opens the
+space, this structures it with named methods.
+Install:
+  npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill creative-thinking-ai --agent claude-code -g -y

@@ -1,0 +1,19 @@
+# Branded Mayhem Skills
+
+> Free, open, MIT-licensed agent skills from Branded Mayhem, a brand studio in Richardson, TX. Each skill is a self-contained workflow installable into Claude Code, Codex, or Cursor via `npx skills add`. They stand alone and pair with superpowers:brainstorming.
+
+Install all skills (Claude Code): `npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --agent claude-code -g -y`
+
+## Skills
+
+- [Core Human Truth](https://brandedmayhem.com/skills/core-human-truth/): Distills a brand, product, or audience down to one validated, evidence-backed sentence (max 25 words) through a six-phase research pipeline. Use for brand truth, audience insight, consumer truth, tension ladder, "what does my audience really believe." Pairs with superpowers:brainstorming — frame the question first, then distill. Install: `npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill core-human-truth --agent claude-code -g -y`
+- [Creative Thinking with AI](https://brandedmayhem.com/skills/creative-thinking-ai/): Runs 10 classic creativity frameworks (SCAMPER, Six Thinking Hats, Mind Mapping, SWOT, Design Thinking, Lotus Blossom, Reverse Brainstorming, Random Word Stimulation, Role Storming) as structured AI workflows for ideation and stress-testing. Pairs with superpowers:brainstorming — brainstorming opens the space, this structures it. Install: `npx skills add Branded-Mayhem-Collective-LLC/branded-mayhem-skills --skill creative-thinking-ai --agent claude-code -g -y`
+
+## Source
+
+- [GitHub repository](https://github.com/Branded-Mayhem-Collective-LLC/branded-mayhem-skills): Source, MIT license, install instructions.
+- [Machine-readable catalog (JSON)](https://brandedmayhem.com/skills/catalog.json)
+
+## About
+
+- [Branded Mayhem](https://brandedmayhem.com): The studio behind these skills. Core Human Truth is the open front door to a full Brandprint brand-strategy engagement.

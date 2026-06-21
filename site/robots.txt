@@ -1,0 +1,28 @@
+# Branded Mayhem Skills — robots.txt
+# NOTE: robots.txt is only honored at a domain root. If these skills deploy at
+# brandedmayhem.com/skills/, MERGE these rules into the existing
+# brandedmayhem.com/robots.txt rather than serving this file from the subpath.
+
+User-agent: *
+Allow: /
+
+# Explicitly welcome answer-engine and search crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://brandedmayhem.com/sitemap.xml
